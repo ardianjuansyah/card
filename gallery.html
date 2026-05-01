@@ -1,0 +1,62 @@
+<!-- =========================
+FILE: gallery.html
+========================= -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+
+  <div class="logo">
+    <a href="index.html">💖💖💖</a>
+  </div>
+
+  <nav id="nav-menu">
+    <a href="index.html">Beranda</a>
+    <a href="gallery.html" class="active">Gallery</a>
+    <a href="message.html">Ucapan</a>
+  </nav>
+
+  <div class="menu-toggle" onclick="toggleMenu()">
+    ☰
+  </div>
+
+</header>
+
+<section class="gallery-section">
+
+  <h1>Gallery Pink 🌸</h1>
+
+  <!-- Upload -->
+<div class="upload-box">
+  <input type="file" id="upload" accept="image/*">
+</div>
+
+  <!-- Preview -->
+  <div class="gallery-grid" id="gallery">
+
+    <div class="gallery-card">
+      <img src="WhatsApp Image 2026-04-17 at 14.46.30.jpeg">
+    </div>
+
+    <div class="gallery-card">
+      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1200&auto=format&fit=crop">
+    </div>
+
+    <div class="gallery-card">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop">
+    </div>
+
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
